@@ -1,0 +1,12 @@
+packages:
+  - "apps/web"
+allowBuilds:
+  sharp: true
+  unrs-resolver: true
+overrides:
+  # Force patched versions of transitive dependencies Next.js 15.5.21
+  # itself still pins internally (spec section 49 Phase 14: dependency
+  # audit) - found via `pnpm audit` after upgrading next/react to resolve
+  # the 24 next<15.5.21 advisories.
+  postcss: ">=8.5.12"
+  sharp: ">=0.35.0"

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "contact_ahmed",
+    "name": "Ahmed",
+    "email": "ahmed@example.test",
+    "aliases": ["Ahmad", "أحمد"]
+  },
+  {
+    "id": "contact_sara",
+    "name": "Sara",
+    "email": "sara@example.test",
+    "aliases": ["Sarah", "سارة"]
+  }
+]

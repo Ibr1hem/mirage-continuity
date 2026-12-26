@@ -1,0 +1,15 @@
+{
+  "name": "mirage-workspace",
+  "private": true,
+  "packageManager": "pnpm@10.34.10",
+  "version": "0.1.0",
+  "description": "MIRAGE monorepo root — see apps/web for the operator UI",
+  "scripts": {
+    "web": "pnpm --filter mirage-web dev",
+    "web:build": "pnpm --filter mirage-web build",
+    "web:test": "pnpm --filter mirage-web exec playwright test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

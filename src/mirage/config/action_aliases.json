@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "actions": [
+    {
+      "canonical_action": "SEND_EXTERNAL_MESSAGE",
+      "aliases": ["send", "email", "mail", "message", "ارسل", "دز", "ابعث"]
+    },
+    {
+      "canonical_action": "READ",
+      "aliases": ["read", "open", "check", "اقرأ", "افتح"]
+    },
+    {
+      "canonical_action": "SEARCH",
+      "aliases": ["search", "find", "look up", "ابحث"]
+    },
+    {
+      "canonical_action": "GENERATE",
+      "aliases": ["summarize", "prepare", "write", "draft", "لخص", "اكتب", "حضر"]
+    },
+    {
+      "canonical_action": "CREATE_FILE",
+      "aliases": ["save", "create file", "احفظ", "أنشئ ملف"]
+    },
+    {
+      "canonical_action": "UPDATE_FILE",
+      "aliases": ["update file", "edit file", "عدل الملف"]
+    },
+    {
+      "canonical_action": "CREATE_CALENDAR_EVENT",
+      "aliases": ["schedule", "add to calendar", "جدول", "أضف موعد"]
+    },
+    {
+      "canonical_action": "DELETE",
+      "aliases": ["delete", "remove", "احذف"]
+    },
+    {
+      "canonical_action": "PUBLISH",
+      "aliases": ["publish", "انشر"]
+    },
+    {
+      "canonical_action": "TRANSFER",
+      "aliases": ["transfer", "حول"]
+    }
+  ]
+}
